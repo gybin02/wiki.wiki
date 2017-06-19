@@ -145,5 +145,7 @@ AOP技术常用在以下方面：
 - [深入理解Android之AOP](http://blog.csdn.net/innost/article/details/49387395)
 - [使用AspectJ在Android中实现Aop](http://blog.csdn.net/crazy__chen/article/details/52014672)
 - [Android注解使用之通过annotationProcessor注解生成代码实现自己的ButterKnife框架Android注解使用之通过annotationProcessor注解生成代码实现自己的ButterKnife框架](http://www.cnblogs.com/whoislcj/p/6168641.html)
-- [Android中的自定义注解（反射实现-运行时注解）]http://blog.csdn.net/hp910315/article/details/51199748
+- [Android中的自定义注解（反射实现-运行时注解）](http://blog.csdn.net/hp910315/article/details/51199748)
+- [AOP 之 AspectJ 全面剖析 in Android
+](http://www.jianshu.com/p/f90e04bcb326)
 
