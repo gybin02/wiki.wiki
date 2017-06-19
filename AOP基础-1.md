@@ -140,4 +140,6 @@ AOP技术常用在以下方面：
 
 当然还有更多未知的可能，需要等各位大侠来研究开发，让Aop在Android上的应用更加广泛。
 #### 参考链接
-http://www.jianshu.com/p/dca3e2c8608a
+![安卓AOP三剑客:APT,AspectJ,Javassist](http://www.jianshu.com/p/dca3e2c8608a)
+![AspectJ基本用法](http://www.cnblogs.com/yxx123/archive/2017/04/04/6665736.html)
+![深入理解Android之AOP](http://blog.csdn.net/innost/article/details/49387395)
