@@ -1,0 +1,37 @@
+###  ADB 命令
+* 查看手机连接情况：
+```
+adb devices
+```
+*  安装 APK
+```
+adb install  [-r] xxx.apk
+-r replace 替换掉
+```
+* 卸载APK；
+```
+adb uninstall [-k] <package>
+-k keep ,是否保留缓存文件 
+```
+* 从电脑上发送文件到设备
+```
+adb push <本地路径> <远程路径>
+```　
+* 从设备上下载文件到电脑
+```
+adb pull <远程路径> <本地路径>
+```
+* 后台杀掉应用
+```
+adb shell 
+然后 
+am force-stop <package>
+或者
+am kill <package>
+```
+>  am命令，am全称activity manager，你能使用am去模拟各种系统的行为，例如去启动一个activity，强制停止进程，发送广播进程，修改设>   备屏幕属性等等
+>  命令窗口通过adb shell 进入android 的Linux命令界面，输入am -help.
+* 清除应用缓存
+```
+adb shell pm clear <PACKAGE>
+```
