@@ -1,3 +1,4 @@
+![git](/gybin02/wiki/blob/master/git_big_jb51.jpg)
 * 查看远程 Repo 地址
 ```
 $ git remote -v
