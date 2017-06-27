@@ -12,7 +12,7 @@ git branch -a
 ```
 * 新增文件
 ```
-git add -A // git add .
+git add -A //or  git add . （add 全部）
 ```
 * 提交 内容
 ```
@@ -62,6 +62,12 @@ git push origin master
 * 新增远程Git 服务器，然后可以一键Push到多个远程Git库
 ```
 git remote set-url --add origin git@git.meiyou.im:zhengxiaobin/k9mail.git
+```
+* git clone 
+```
+git clone https://github.com/...
+//clone 某个分支：
+git clone -b b1 https://github.com/...
 ```
 
 
