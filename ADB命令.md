@@ -1,4 +1,5 @@
 ###  ADB 命令
+https://developer.android.com/studio/command-line/adb.html#IntentSpec
 * 查看手机连接情况：
 ```
 adb devices
@@ -43,6 +44,10 @@ am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group
 ```
 or 
 ```
-        Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
-        startActivity(intent);
+  Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
+  startActivity(intent);
 ```
+
+am= activity manager
+
+pm= package Manager ;
