@@ -31,6 +31,8 @@ git reset HEAD,   git reset HEAD^ (还原到前一个提交)
 *  拉取数据
 ```
 git pull
+>$ git pull <远程库名> <远程分支名>:<本地分支名>  
+
 ```
 * 推送数据
 ```
