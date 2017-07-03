@@ -37,3 +37,12 @@ am命令，am全称activity manager，你能使用am去模拟各种系统的行�
 ```
 adb shell pm clear <PACKAGE>
 ```
+- 发送Intent; 进入App;
+```
+am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group
+```
+or 
+```
+        Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
+        startActivity(intent);
+```
