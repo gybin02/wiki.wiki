@@ -72,7 +72,12 @@ git clone https://github.com/...
 //clone 某个分支：
 git clone -b b1 https://github.com/...
 ```
-
+* 新增并推送新分支：
+```
+execCmd("git checkout -b "+branch_name)
+execCmd("git push origin "+branch_name)
+execCmd("git branch --set-upstream-to=origin/"+branch_name+" "+branch_name)
+```
 
 ### 自带Vi 操作
 * 在「命令行模式（command mode）」下按一下字母「i」就可以进入「插入模式（Insert mode）」，这时候你就可以开始输入文字了。 
