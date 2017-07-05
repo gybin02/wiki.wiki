@@ -84,30 +84,6 @@ git clone -b b1 https://github.com/...
 : q! (输入q!， 不存盘强制退出vi) 
 ```
 
-### Mac 常用命令行：
-* 进入目录：
-```
-cd Download
-```
-* 列出目录下的所有文件
-```
-ls
-```
-* 创建目录：
-```
-mkdir  newFolder
-```
-* 打开文件
-```
-open test.txt
-```
-* 删除
-```
-#rm -r xxx //删除名字为xxx的文件夹及其里面的所有文件 
-#rm xxx //删除文件xxx 
-#rmdir xxx //删除xxx的文件夹
-```
-
 ### GitHub
 * 生成 Github badge
 
