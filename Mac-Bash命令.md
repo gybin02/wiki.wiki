@@ -78,35 +78,35 @@ nl	|给文件加上行号|	nl file1 >file2
 
 | 命令名        | 功能描述          | 使用举例          |
 | ------------- |:-------------:| :-------------:|
-passwd	修改用户密码	passwd
-chmod	改变文件或目录的权限|	chmod ug+x filename
-umask	定义创建文件的权限掩码|	umask 027
-chown	改变文件或目录的属主|	chown newowner filename
-chgrp	改变文件或目录的所属组|	chgrp staff filename
-xlock	给终端上锁|	xlock -remote
+passwd	|修改用户密码	passwd
+chmod	|改变文件或目录的权限|	chmod ug+x filename
+umask	|定义创建文件的权限掩码|	umask 027
+chown	|改变文件或目录的属主|	chown newowner filename
+chgrp	|改变文件或目录的所属组|	chgrp staff filename
+xlock	|给终端上锁|	xlock -remote
 ### 编程操作
 
 | 命令名        | 功能描述          | 使用举例          |
 | ------------- |:-------------:| :-------------:|
-make	维护可执行程序的最新版本|	make
-touch	更新文件的访问和修改时间|	touch -m 05202400 filename
-dbx	命令行界面调试工具|	dbx a.out
-xde	图形用户界面调试工具|	xde a.out
+make	|维护可执行程序的最新版本|	make
+touch	|更新文件的访问和修改时间|	touch -m 05202400 filename
+dbx	|命令行界面调试工具|	dbx a.out
+xde	|图形用户界面调试工具|	xde a.out
 ### 进程操作
 
 | 命令名        | 功能描述          | 使用举例          |
 | ------------- |:-------------:| :-------------:|
-ps	显示进程当前状态	ps u
-kill	终止进程	kill -9 30142
-nice	改变待执行命令的优先级	nice cc -c *.c
-renice	改变已运行进程的优先级	renice +20 32768
+ps	|显示进程当前状态|	ps u
+kill	|终止进程|	kill -9 30142
+nice	|改变待执行命令的优先级|	nice cc -c *.c
+renice	|改变已运行进程的优先级|	renice +20 32768
 ### 时间操作
 
 | 命令名        | 功能描述          | 使用举例          |
 | ------------- |:-------------:| :-------------:|
-date	显示系统的当前日期和时间	date
-cal	显示日历	cal 8 1996
-time	统计程序的执行时间	time a.out
+date	|显示系统的当前日期和时间|	date
+cal	|显示日历|	cal 8 1996
+time	|统计程序的执行时间|	time a.out
 ### 网络与通信操作
 
 | 命令名        | 功能描述          | 使用举例          |
