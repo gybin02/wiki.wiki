@@ -1,53 +1,27 @@
 ###  ADB 命令
 https://developer.android.com/studio/command-line/adb.html#IntentSpec
-* 查看手机连接情况：
-```
-adb devices
-```
-*  安装 APK
-```
-adb install  [-r] xxx.apk
--r replace 替换掉
-```
 
-* 卸载APK；
-```
-adb uninstall [-k] <package>
--k keep ,是否保留缓存文件 
-```
+| 命令名        | 功能描述          | 使用举例          |
+| ------------- |:-------------:| :-------------:|
+adb devices| 查看手机连接情况|
+adb install  [-r] xxx.apk|安装 APK|-r replace 替换掉
+adb uninstall [-k] <package>|卸载APK|-k keep ,是否保留缓存文件 
+adb push <本地路径> <远程路径>|从电脑上发送文件到设备|
+adb pull <远程路径> <本地路径>|从设备上下载文件到电脑|
+adb shell|进入Shell 里面|
 
-* 从电脑上发送文件到设备
-```
-adb push <本地路径> <远程路径>
-```
+### Shell
+- am= activity manager 
+- pm= package Manager 
 
-* 从设备上下载文件到电脑
-```
-adb pull <远程路径> <本地路径>
-```
+| 命令名        | 功能描述          | 使用举例          |
+| ------------- |:-------------:| :-------------:|
+am force-stop <package> or am kill <package>|杀掉应用|am命令，am全称activity manager，你能使用am去模拟各种系统的行为，例如去启动一个activity，强制停止进程，发送广播进程，修改设>   备屏幕属性等等； 命令窗口通过adb shell 进入android 的Linux命令界面，输入am -help
+adb shell pm clear <PACKAGE>|清除应用缓存|
+am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group|发送Intent; 进入App;|
 
-* 后台杀掉应用
-```
-adb shell //进入Shell 里面
-am force-stop <package> or am kill <package> // 杀掉应用
-```
-am命令，am全称activity manager，你能使用am去模拟各种系统的行为，例如去启动一个activity，强制停止进程，发送广播进程，修改设>   备屏幕属性等等； 命令窗口通过adb shell 进入android 的Linux命令界面，输入am -help
-
-
-- 清除应用缓存
-```
-adb shell pm clear <PACKAGE>
-```
-- 发送Intent; 进入App;
-```
-am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group
-```
-or 
-```
+```java
   Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
   startActivity(intent);
 ```
 
-am= activity manager
-
-pm= package Manager ;
