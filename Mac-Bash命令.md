@@ -25,3 +25,7 @@ open .
 #rm xxx //删除文件xxx 
 #rmdir xxx //删除xxx的文件夹
 ```
+* 显示当前工作路径：
+```
+pwd
+```
