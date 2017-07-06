@@ -94,7 +94,7 @@ execCmd("git branch --set-upstream-to=origin/"+branch_name+" "+branch_name)
 
 https://shields.io/
 
-```
+```cmd
 # Git 操作
 $ git init #create repository
 $ git add <filename> # add file
