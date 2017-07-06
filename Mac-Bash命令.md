@@ -1,34 +1,13 @@
 ### Mac 常用命令行：
-* 进入目录：
-```
-cd Download
-```
-* 列出目录下的所有文件
-```
-ls
-```
-* 创建目录：
-```
-mkdir  newFolder
-```
-* 打开文件
-```
-open test.txt
-```
-* 使用Finder 打开当前目录
-```
-open .
-```
-* 删除
-```
-#rm -r xxx //删除名字为xxx的文件夹及其里面的所有文件 
-#rm xxx //删除文件xxx 
-#rmdir xxx //删除xxx的文件夹
-```
-* 显示当前工作路径：
-```
-pwd
-```
+| 命令名        | 功能描述          | 使用举例          |
+| ------------- |:-------------:| :-------------:|
+cd Download|进入目录|cd Download
+ls| 列出目录下的所有文件|
+mkdir| 创建目录：|mkdir  newFolder
+open| 打开文件|open test.txt
+open .|使用Finder 打开当前目录|
+rm|删除| #rm -r xxx //删除名字为xxx的文件夹及其里面的所有文件 <br>#rm xxx //删除文件xxx <br> #rmdir xxx //删除xxx的文件夹
+pwd|显示当前工作路径：|
 
 
 ### 目录操作
@@ -120,6 +99,7 @@ ping	|给一个网络主机发送 回应请求|	ping hpc.sp.net.edu.cn
 mail	|阅读和发送电子邮件|	mail
 write	|给另一用户发送报文|	write username pts/1
 mesg	|允许或拒绝接收报文|	mesg n
+ifconfig |显示ip配置| ifconfig en0
 ### Korn Shell 命令
 
 | 命令名        | 功能描述          | 使用举例          |
