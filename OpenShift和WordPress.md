@@ -11,7 +11,7 @@ AAAAB3NzaC1yc2EAAAADAQABAAABAQC9GYzaf5ri0mnWVGOgXdkHygosyHCX2rtpLrsx2tZ5lGnF5XQn
 
 ### 部署
 ####  使用OpenShit 部署WordPress。
-![](http://note.youdao.com/yws/res/7274/77E4CB6ABC634F2FBC4E78443010A8D7)
+![](https://github.com/gybin02/wiki/blob/master/openshift/openshift.png)
 
 - 在Web端 新增一个Domain，新建一个APPlication.点击一步步生成,需要一个SSH 公钥
 - OpenShift 会为 每一个Application 生成一个二级域名： **wptao.rhcloud.com.，被国内墙了，无法访问。
@@ -20,7 +20,7 @@ AAAAB3NzaC1yc2EAAAADAQABAAABAQC9GYzaf5ri0mnWVGOgXdkHygosyHCX2rtpLrsx2tZ5lGnF5XQn
 
 ####  代码上传；
 在APPlication 右侧有SSH Clone 地址，复制
-![](http://note.youdao.com/yws/res/7273/60F78DE502FA42A38AE679070AF133AC)
+![](https://github.com/gybin02/wiki/blob/master/openshift/ssh.png)
  b. 使用TortorseGit, 自带有 PuttyGen （用来生成公钥，和私钥（*.ppk））.
  c. TortoiseGit 自带有 SSH Client  : TortoisePlink.exe  在Setting -》 NetWork 目录下可以 查看
  d. 直接使用TortorseGit Clone 功能 下载代码。
@@ -45,7 +45,7 @@ http://www.freehao123.com/incapsula-cdn/
 //2016-1229 新增， 如果是Mac 可以选择 ，FileZilla Mac， （新增站点后连接）
 MAc 需要配置下SSH秘钥：(默认的秘钥在/.ssh目录下，但是选择文件的时候会找不到，需要复制一份出去) 
 
-![](http://note.youdao.com/yws/res/7272/17959FD08EF246FFBEE495B513D32435)
+![](https://github.com/gybin02/wiki/blob/master/openshift/filezilla.png)
 9、登录过程中，会出现是否添加密钥缓存的对话框，点击“是”，确认即可。
 10、登录成功后，依次打开/app-root/repo/php（上传代码位置），即可看到您的WordPress根目录文件夹了！
 12、下载WordPress根目录下的wp-config.php配置文件到本地。
