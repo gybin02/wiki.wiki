@@ -1,9 +1,11 @@
 ### Finder 常用命令
-cmd+space 打开 spotlight,
-cmd+C  复制
-Cmd+V 拷贝
-Cmd+option+ V  剪切
-F2 重命名
+| 命令名        | 功能描述          | 使用举例          |
+| ------------- |:-------------:| :-------------:|
+cmd+space |打开 spotlight,|
+cmd+C|  复制|
+Cmd+V| 拷贝|
+Cmd+option+ V|  剪切|
+F2 |重命名|
 
 
 ### Mac 常用命令行：
