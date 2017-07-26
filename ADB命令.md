@@ -4,7 +4,7 @@ https://developer.android.com/studio/command-line/adb.html#IntentSpec
 | 命令名        | 功能描述          | 使用举例          |
 | ------------- |:-------------:| :-------------:|
 adb devices| 查看手机连接情况|
-adb install  [-r] xxx.apk|安装 APK|-r replace 替换掉
+adb [-s XXXX]install  [-r] xxx.apk|安装 APK|-r replace 替换掉, -s 指定设备名
 adb uninstall [-k] <package>|卸载APK|-k keep ,是否保留缓存文件 
 adb push <本地路径> <远程路径>|从电脑上发送文件到设备|
 adb pull <远程路径> <本地路径>|从设备上下载文件到电脑|
