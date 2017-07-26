@@ -43,9 +43,9 @@ git push
 ``` 
 git checkout  feature_1.0
 ```
-* 新建分支并 切换分支
+* 新建分支并 切换分支 [本地分支][服务器分支，origin: 服务器地址]
 ```
-git checkout -b feature_1.0
+git checkout -b feature_1.0 origin/feature_1.0
 ```
 * 推送的远程服务端分支：
 ```
