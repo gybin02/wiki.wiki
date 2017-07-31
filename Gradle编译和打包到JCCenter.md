@@ -64,6 +64,7 @@ task javadoc(type: Javadoc) {
 //如果还是不行直接去掉javadoc 这个task:
 //在 Project 的 build.gradle 中加入以下代码：
 tasks.getByPath(":要上传的库Model名称:mavenAndroidJavadocs").enabled = false
+// 加上 --debug 可以查看所有的 Javadoc 错误信息， 比如：这种写法会报错： @author zhengxiaogin <gybbin02@gmail.com>
 ```
 * 提示 Could not create package :  gybin02/maven/Jet ； 是因为第一次 需要新在 bintray 建立一个Repo，比如maven。需要跟gradle 里面的配置一样；
 * 提示 bintrayUpload 无法找到，是因为 这个任务在 库工程里需要变成：  
