@@ -71,7 +71,7 @@ tasks.getByPath(":要上传的库Model名称:mavenAndroidJavadocs").enabled = fa
 ./gradlew :jet_router:bintrayUpload -PbintrayUser=gybin02 -PbintrayKey=“Key” -PdryRun=false
 ```
 
-#### 功能提示： 使Android Studio打出来的AAR包，带有源代码注释：
+#### 小提示： 使Android Studio打出来的AAR包，带有源代码注释：
 
 1. 在打包的mvn.gradle 文件里面：新增
 ```
@@ -85,3 +85,5 @@ artifacts {
 }
 
 ```
+
+#### bintrayUpload 上传成功后，需要去后台提交审核；
