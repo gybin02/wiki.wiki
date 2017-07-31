@@ -34,12 +34,12 @@ apply plugin: 'com.novoda.bintray-release'
 ...
 
 publish {
-    userOrg = 'tangsiyuan'      //bintray注册的用户名
-    groupId = 'com.tsy'         //compile引用时的第1部分groupId
-    artifactId = 'myokhttp'     //compile引用时的第2部分项目名
-    publishVersion = '1.0.0'    //compile引用时的第3部分版本号
+    userOrg = 'gybin02'      //bintray注册的用户名
+    groupId = 'com.meiyou.framework'         //compile引用时的第1部分groupId
+    artifactId = 'jet'     //compile引用时的第2部分项目名
+    publishVersion = '1.0.0'    //compile引用时的第3部分版本号,不支持打SNAPSHOT
     desc = 'This is a okhttp3 extend library'
-    website = 'https://github.com/tsy12321/MyOkHttp'
+    website = 'https://github.com/gybin02/jet'
 }
 ```
 最后打开Termainal执行命令
