@@ -51,9 +51,9 @@ publish {
  * 提示 Daemon Process无法起来，是由于adb 还没有启动： 可以点击下运行工具条的运行按钮；
  * 提示： gradlew: Permission Denied； 需要加上： chmod +x gradlew
  * 提示JavaDoc任务失败。我遇到是是 找不到 supportV4 的包； 奇怪的是，我的代码是有引入
-解决方法：javadoc，配上忽略参数；failOnError，
+解决方法：打包的库工程的Gradle配置： javadoc，配上忽略参数；failOnError，
 * 打包版本号不支持 SNAPSHOT；
-```
+```groovy
 task javadoc(type: Javadoc) {
   source = android.sourceSets.main.java.srcDirs
   classpath += project.files(android.getBootClasspath().join(File.pathSeparator))
@@ -61,6 +61,12 @@ task javadoc(type: Javadoc) {
   options.encoding "UTF-8"
   options.charSet 'UTF-8'
 }
+//如果还是不行直接去掉javadoc 这个task:
+//在 Project 的 build.gradle 中加入以下代码：
+```groovy
+tasks.getByPath(":要上传的库Model名称:mavenAndroidJavadocs").enabled = false
+```
+
 
 ```
 * 提示 Could not create package :  gybin02/maven/Jet ； 是因为第一次 需要新在 bintray 建立一个Repo，比如maven。需要跟gradle 里面的配置一样；
