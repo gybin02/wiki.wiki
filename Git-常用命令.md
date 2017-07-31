@@ -66,6 +66,11 @@ git push origin master
 ```
 git remote set-url --add origin git@git.meiyou.im:zhengxiaobin/k9mail.git
 ```
+或者：
+```
+git remote add origin git@github.com:gybin02/RouterKit.git
+git push -u origin master
+```
 * git clone 
 ```
 git clone https://github.com/...
