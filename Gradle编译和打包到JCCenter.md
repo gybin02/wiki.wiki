@@ -48,6 +48,7 @@ publish {
 ```
 
 #### 可能遇到的问题：
+ * 提示： gradlew: Permission Denied； 需要加上： chmod +x gradlew
  * 提示JavaDoc任务失败。我遇到是是 找不到 supportV4 的包； 奇怪的是，我的代码是有引入
 解决方法：javadoc，配上忽略参数；failOnError，
 * 打包版本号不支持 SNAPSHOT；
