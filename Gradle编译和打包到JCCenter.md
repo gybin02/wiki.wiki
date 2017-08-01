@@ -71,6 +71,7 @@ tasks.getByPath(":要上传的库Model名称:mavenAndroidJavadocs").enabled = fa
 ```
 ./gradlew :jet_router:bintrayUpload -PbintrayUser=gybin02 -PbintrayKey=“Key” -PdryRun=false
 ```
+*  提示 BintrayUpload成功，但是 查看后台并没有发现已经上传的库，可能是由于： bintray 的账号限制，一天只能传两个库。
 
 #### 小提示： 使Android Studio打出来的AAR包，带有源代码注释：
 
