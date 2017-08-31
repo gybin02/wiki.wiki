@@ -50,6 +50,8 @@ git checkout -b feature_1.0 origin/feature_1.0
 * 推送的远程服务端分支：
 ```
 git push origin feature_2.0
+\\全新推送
+git push -u origin master
 ```
 * 更改Git 远程地址，并推送到远程服务器
 ```
