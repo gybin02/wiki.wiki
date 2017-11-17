@@ -1,0 +1,3 @@
+- 把CSS下载到本地，编写HTML的时候就有 代码提示；
+- 使用Emmet写法快速HTML编写；比如ul.nav>li.nav-item*3>a.nav-link ；然后按Tab键
+- reformat HTMl 无效的问题：进入 Editor>Code Style>HTML 点击 Other Tab，修改 insert new Line before, 新增 a, li
