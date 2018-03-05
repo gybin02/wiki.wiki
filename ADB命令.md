@@ -19,6 +19,7 @@ adb shell|进入Shell 里面|
 am force-stop <package> or am kill <package>|杀掉应用|am命令，am全称activity manager，你能使用am去模拟各种系统的行为，例如去启动一个activity，强制停止进程，发送广播进程，修改设>   备屏幕属性等等； 命令窗口通过adb shell 进入android 的Linux命令界面，输入am -help
 adb shell pm clear [PACKAGE] |清除应用缓存|
 am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group|发送Intent; 进入App;|
+adb shell monkey -v -p com.xx.xx 100 |monkey 随机测试|
 
 ```java
   Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
