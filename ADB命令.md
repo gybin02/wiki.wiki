@@ -21,6 +21,7 @@ adb shell pm clear [PACKAGE] |清除应用缓存|
 am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group|发送Intent; 进入App;|
 adb shell monkey -v -ignore-crashes -p com.xx.xx 100 |monkey 随机测试|4.1.throttle参数：指定事件之间的间隔时间 
 adb shell monkey -throttle :milliseconds是时间值 ，单位毫秒 
+adb shell monkey -ignore-crashes |:忽略崩溃和异常事件 |
 
 ```java
   Intent intent=new Intent("android.intent.action.VIEW", Uri.parse("meetyou.linggan:///circles/group"));
