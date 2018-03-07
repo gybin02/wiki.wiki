@@ -10,3 +10,8 @@
 ```groove 
 ./gradlew app:androidDependcies 
 ```
+独立模块依赖。 >1.txt 输出 到文件。
+```
+./gradlew :acccount:dependencies --configuration compile  >1.txt
+
+```
