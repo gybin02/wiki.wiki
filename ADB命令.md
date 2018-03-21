@@ -22,8 +22,11 @@ am start -a android.intent.action.VIEW -d meetyou.linggan:///circles/group|发�
 adb shell monkey -v --ignore-crashes -p com.xx.xx 100 |monkey 随机测试|4.1.throttle参数：指定事件之间的间隔时间 
 adb shell monkey --throttle :milliseconds是时间值 ，单位毫秒 
 adb shell monkey --ignore-crashes |:忽略崩溃和异常事件 |
-ps  |grep monkey 然后   kill pid 8111| 终止 Monkey进程|
 
+
+```
+ps  |grep monkey” 然后   kill pid 8111| 终止 Monkey进程|
+```
 
 
 
