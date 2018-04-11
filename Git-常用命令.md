@@ -73,6 +73,20 @@ git remote set-url --add origin git@git.meiyou.im:zhengxiaobin/k9mail.git
 git remote add origin git@github.com:gybin02/RouterKit.git
 git push -u origin master
 ```
+复制的功能： 本地开分支有修改，并拉取远程分支内容，合并
+```
+1. 新建dev 分支 
+ git checkout -b dev 
+2. reset 到最初提交
+3. 关联远程分支， 
+git remote add pb git@github.com:HujiangTechnology/gradle_plugin_android_aspectjx.git
+4. 下载远程分支内容
+git pull pb master
+5. 合并dev 到 master
+6.  remove github 远程分支。
+```
+
+
 * git clone 
 ```
 git clone https://github.com/...
