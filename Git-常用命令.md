@@ -171,3 +171,13 @@ $ git push origin --tags #推送全部未推送过的本地标签
 $ git tag -d v0.1 #删除本地标签
 $ git push origin :refs/tags/v0.9 #删除远程标签
 ```
+
+
+### Git Clone depth 导致的问题； 
+导致 远程分支看不到，需要手动加上去
+```
+ git remote set-branches --add origin pregnancy-dev
+```
+
+
+
