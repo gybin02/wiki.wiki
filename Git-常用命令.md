@@ -90,8 +90,8 @@ git pull pb master
 * git clone 
 ```
 git clone https://github.com/...
-//clone 某个分支：
-git clone -b b1 https://github.com/...
+//clone 某个分支： 深度 depth
+git clone -b b1 <--depth=100> https://github.com/...
 ```
 * 新增并推送新分支：
 ```
