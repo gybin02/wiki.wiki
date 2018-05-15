@@ -209,4 +209,21 @@ remotes/origin/master
 1. open .git/config file 
 2. 删除 [remote "origin"] fetch = +refs/heads/6796:refs/remotes/origin/6796
 
+### repository太大
+最近遇到项目所使用的repository太大的情况，这种情况下如果要clone应该怎么做呢？
+
+网上找了一圈，各种说法都有，我试了一下发现最好使的办法如下
+
+git clone -depth 1 url
+
+cd url
+
+git fetch --depth 2
+
+git fetch --depth 3 #注意这里可以是任意大的数字，只要你的buffer允许
+
+最后
+
+git pull即可
+
 
