@@ -7,7 +7,7 @@ var result= ...;
 
 for(var i=0;i<result.data.length;i++){
 	var item= result.data[i];
-	item.radio=(item.PB/item.PETTM)*100;
+	item.ROE=(item.PB/item.PETTM)*100;
 	item.PB=parseFloat(item.PB);
 	item.PETTM=parseFloat(item.PETTM);
 	item.PETTM50Percentile= parseFloat(item.PETTM50Percentile);
