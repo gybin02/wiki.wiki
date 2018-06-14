@@ -18,6 +18,6 @@ for(var i=0;i<result.data.length;i++){
 3. 数据显示
 
 ```
-	console.table(result.data,["SecuAbbr","PETTM","PB","radio","PETTM50Percentile","PB50Percentile"])
+	console.table(result.data,["SecuAbbr","PETTM","PB","ROE","PETTM50Percentile","PB50Percentile"])
 
 ```
