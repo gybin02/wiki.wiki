@@ -227,3 +227,35 @@ git fetch --depth 3 #注意这里可以是任意大的数字，只要你的buffe
 git pull即可
 
 
+#### git shallow clone之后切换远程分支的方案
+
+https://my.oschina.net/abcfy2/blog/817432
+取回tag
+这个很简单
+
+git fetch --tags
+重新把远程的tag fetch到本地的origin仓库即可，然后在git tag就会看到tag了，之后再用checkout就可以了。
+
+取回分支
+这个就不是那么好办了，因为这个要求shallow clone必须转换为deep clone。如果你不想删掉现在的仓库目录重新clone的话，需要做下面两步:
+```
+git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+git fetch --unshallow
+```
+
+其中，第一步git config是容易被忽视的，shallow clone之后，remote.origin.fetch的值是+refs/heads/master:refs/remotes/origin/master，所以会发现怎么fetch都没有其他分支。
+
+
+### 其他
+他只会把默认分支clone下来，其他远程分支并不在本地，所以这种情况下，需要用如下方法拉取其他分支：
+```
+$ git clone --depth 1 https://github.com/dogescript/xxxxxxx.git
+$ git remote set-branches origin 'remote_branch_name'
+$ git fetch --depth 1 origin remote_branch_name
+$ git checkout remote_branch_name
+```
+作者：SuperBinlin
+链接：https://www.jianshu.com/p/1031dd2a6c3a
+來源：简书
+简书著作权归作者所有，任何形式的转载都请联系作者获得授权并注明出处。
+
