@@ -135,3 +135,10 @@ stty	|显示或重置控制键定义|	stty -a
 du	|查询磁盘使用情况|	du -k subdir
 df	|显示文件系统的总空间和可用空间|	df /tmp
 w	|显示当前系统活动的总信息|	w
+
+
+
+### SSH 
+.ssh 目录在： /Users/tony/.ssh
+
+ssh-key:  vim id_rsa.pub
