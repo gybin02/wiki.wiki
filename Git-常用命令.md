@@ -259,3 +259,18 @@ $ git checkout remote_branch_name
 來源：简书
 简书著作权归作者所有，任何形式的转载都请联系作者获得授权并注明出处。
 
+
+## 提交
+ git commit -am "log log"
+
+## 切换分支
+ git checkout -b develop   (-b 创建新分支)
+
+## 上传 
+git push -u  origin develop (-u 建立下拉关联) 
+
+git push  （默认push当前分支）
+## 下拉
+git pull origin develop 
+git pull 全部
+
